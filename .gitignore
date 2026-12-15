@@ -1,0 +1,6 @@
+# Local temporary references & scratch
+assets/ref-*.png
+assets/ref-*.jpg
+assets/ref-*.jpeg
+*.tmp
+.DS_Store
