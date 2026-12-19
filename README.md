@@ -27,7 +27,7 @@ Focused on predictable memory footprints, single-binary deployment, and discipli
 ### Latest Releases
 
 <!-- RELEASES:START -->
-```textrelais         v1.0.0       2026-12-15
+```textrelais         v1.0.1       2026-12-18
 telaio         v0.1.0       2026-12-14
 DLSS-Studio    active dev   —
 clapper        active dev   —
